@@ -32,6 +32,7 @@ minversion = "8.0"
 testpaths = ["tests"]
 addopts = ["-ra", "--strict-markers", "--strict-config"]
 markers = [
+    "unit: fast, isolated tests with no external dependencies",
     "integration: tests that exercise external services or environment wiring",
 ]
 
