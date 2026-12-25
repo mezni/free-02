@@ -1,0 +1,56 @@
+# See https://github.com/github/gitignore/blob/main/Node.gitignore
+node_modules/
+/.pnp/
+.pnp.js
+
+# Testing
+coverage/
+
+# Runtime data
+*.log
+*.pid
+*.seed
+
+# Dependency directories
+node_modules/
+vendor/
+
+# Production builds
+dist/
+build/
+
+# Miscellaneous
+.DS_Store
+*.env*.local
+
+# TypeScript
+*.tsbuildinfo
+*.tsbuildinfo.backup
+
+# React Native
+/#gen/
+/android/app/build/
+/android/build/
+/android/gradlew/
+/android/gradle/
+/ios/build/
+/ios/Pods/
+
+# Docker
+.dockerignore
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Environment
+.env
+
+# BUILD-MANIFEST
+BUILD-MANIFEST.json
+
+# docker-compose
+docker-compose.yml
